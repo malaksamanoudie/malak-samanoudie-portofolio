@@ -449,7 +449,18 @@ function openProject(id) {
       </button>`).join("")}
     </div>` : "";
   lastFocusedElement = document.activeElement;
-  el("#projectModalContent").innerHTML = `<div class="modal-body"><div class="card-meta">${esc(p.category)} · ${esc(p.year)}</div><h2 id="projectModalTitle">${esc(p.title)}</h2><img class="modal-cover" src="${esc(p.cover)}" alt=""><p>${esc(p.description)}</p><h3>Highlights</h3><ul class="modal-highlights">${p.highlights.map(h => `<li>${esc(h)}</li>`).join("")}</ul><div class="project-tools">${p.tools.map(t => `<span class="project-tool">${esc(t)}</span>`).join("")}</div>${galleryMarkup}</div>`;
+  el("#projectModalContent").innerHTML = `<div class="modal-body"><div class="card-meta">${esc(p.category)} · ${esc(p.year)}</div><h2 id="projectModalTitle">${esc(p.title)}</h2><img class="modal-cover" src="${esc(p.cover)}" alt=""><p>${esc(p.description)}</p>
+
+${p.link ? `
+  <a class="project-link"
+     href="${esc(p.link)}"
+     target="_blank"
+     rel="noopener noreferrer">
+     View Interactive Dashboard ↗
+  </a>
+` : ""}
+
+<h3>Highlights</h3><ul class="modal-highlights">${p.highlights.map(h => `<li>${esc(h)}</li>`).join("")}</ul><div class="project-tools">${p.tools.map(t => `<span class="project-tool">${esc(t)}</span>`).join("")}</div>${galleryMarkup}</div>`;
   const modal = el("#projectModal");
   modal.classList.add("open");
   modal.setAttribute("aria-hidden", "false");
