@@ -1,9 +1,9 @@
 {
   "name": "Malak Zenbaa",
-  "title": "Business Analyst | Data Analytics",
-  "cvUrl": "https://drive.google.com/file/d/15RiXKCW_2bam5E14Z5l3kc-KBRYPEfM6/view",
-  "roles":  ["Data Analytics"],
-  "summary": "Business Informatics graduate specializing in Business Analytics, with hands-on experience using SQL, Python, Excel, and Power BI to clean and analyze data, build dashboards, and turn findings into actionable insights. Currently working as a Business Analyst, bringing experience in requirements gathering and stakeholder collaboration to connect data analysis with business decisions.",
+  "title": "Data Analyst | SQL | Power BI | Python | Excel | Tableau",
+  "cvUrl": "https://drive.google.com/file/d/1awghWa7CcSq7mflkqVn0CsgouvBTS0hr/view?usp=sharing",
+  "roles": ["Data Analyst", "Business Intelligence", "Data Analytics"],
+  "summary": "Business Informatics graduate specializing in Business Analytics, with professional experience as a Business Analyst and hands-on data analytics projects using SQL, Power BI, Python, Excel, and Tableau. Skilled in data cleaning, exploratory data analysis, KPI reporting, data modeling, and interactive dashboard development. Passionate about transforming complex datasets into actionable business insights and supporting data-driven decision-making.",
   "contact": {
     "email": "malaksamanoudie@gmail.com",
     "phone": "+20 1122269928",
@@ -12,51 +12,125 @@
     "github": ""
   },
   "stats": [
-    {"value":"10+","label":"Analytics Projects"},
-    {"value":"6","label":"Certificates"},
-    {"value":"2026","label":"Graduate"}
+    {"value": "10+", "label": "Analytics Projects"},
+    {"value": "6", "label": "Credentials & Awards"},
+    {"value": "2026", "label": "Graduation Year"}
   ],
   "services": [
-    {"icon":"chart","title":"Data Analytics","description":"Cleaning and exploring data with SQL, Python, Pandas, and Excel to uncover trends and answer business questions."},
-    {"icon":"dashboard","title":"Business Intelligence","description":"Building interactive dashboards with Power BI and Tableau, using data modeling, DAX, KPI tracking, and data storytelling to turn insights into actionable business decisions."},
-    {"icon":"briefcase","title":"Business Analysis","description":"Requirements gathering, BRDs, user stories, process mapping, and stakeholder communication to turn business needs into clear solutions."},
-    {"icon":"code","title":"Predictive Analytics","description":"Using Python and machine learning to build predictive models and recommendation systems that support decisions."}
+    {
+      "icon": "chart",
+      "title": "Data Analytics",
+      "description": "Cleaning, transforming, validating, and analyzing data using SQL, Python, and Excel to identify trends, answer business questions, and generate actionable insights."
+    },
+    {
+      "icon": "dashboard",
+      "title": "Business Intelligence",
+      "description": "Developing interactive Power BI and Tableau dashboards using Power Query, DAX, data modeling, KPI reporting, and data storytelling."
+    },
+    {
+      "icon": "briefcase",
+      "title": "Business Analysis",
+      "description": "Analyzing business requirements, preparing BRDs and user stories, and collaborating with stakeholders and technical teams to support effective business solutions."
+    },
+    {
+      "icon": "code",
+      "title": "Predictive Analytics",
+      "description": "Applying Python and machine learning techniques, including regression and recommendation systems, to identify patterns and support data-driven decisions."
+    }
   ],
   "experience": [
-    {"role":"Business Analyst","company":"SelectEG","period":"Aug 2026 — Present","description":"Gather and analyze business requirements, prepare BRDs, user stories, process flows and acceptance criteria, coordinate with technical and business teams, and support testing and validation."},
-    {"role":"Sales Representative","company":"Red Bull","period":"Oct 2024","description":"Promoted products, communicated with customers, and developed communication, teamwork and problem-solving skills in a fast-paced environment."},
-    {"role":"Human Resources Intern","company":"Microsystems","period":"Jul 2024","description":"Created advertisements and conducted calls to support employee recruitment."},
-    {"role":"Intern","company":"Commercial International Bank","period":"Sep 2024","description":"Completed training in HR learning and development, financial literacy, data analysis and entrepreneurship."}
+    {
+      "role": "Business Analyst",
+      "company": "SelectEG",
+      "period": "Aug 2026 — Present",
+      "description": "Gather, analyze, and document business requirements in collaboration with stakeholders and technical teams. Track project deliverables, work items, and operational statuses within the Delivery Hub. Coordinate BRD reviews and cross-functional follow-ups to clarify requirements and support project delivery."
+    },
+    {
+      "role": "Sales Representative",
+      "company": "Red Bull",
+      "period": "Oct 2024 — Jun 2025",
+      "description": "Promoted products, engaged with customers, and developed communication, teamwork, and problem-solving skills in a fast-paced environment."
+    },
+    {
+      "role": "Intern",
+      "company": "Commercial International Bank (CIB)",
+      "period": "Sep 2024 — Oct 2024",
+      "description": "Completed internship training in data analysis, financial literacy, HR development, and entrepreneurship."
+    },
+    {
+      "role": "Human Resources Intern",
+      "company": "Microsystems",
+      "period": "Jul 2024 — Aug 2024",
+      "description": "Supported recruitment activities through job advertisements and candidate communication."
+    }
   ],
   "education": [
-    {"degree":"Bachelor of Business Informatics","school":"Egypt University of Informatics, Cairo, Egypt","period":"2022 — 2026","description":"Specialization: Business Analytics. GPA: 3.7/4.0"}
-  ],
- "skills": [
-  {"label":"SQL — Queries, Joins & Data Analysis","level":90},
-  {"label":"Power BI — Data Modeling, DAX & Dashboards","level":95},
-  {"label":"Python — Pandas, NumPy & Matplotlib","level":98},
-  {"label":"Excel — Data Cleaning, PivotTables & Reporting","level":98},
-  {"label":"Business Analysis — Requirements, BRDs & User Stories","level":90},
-  {"label":"Machine Learning — Predictive Models & Recommendations","level":95},
-  {"label":"Tableau — Data Visualization & Interactive Dashboards","level":90}
-],
-  "certificates": [
-
-{
-  "title": "Data Analytics Essentials",
-  "issuer": "Cisco Networking Academy",
-  "date": "Nov 2026",
-  "description": "Data analytics processes, data cleaning, statistical analysis, data visualization, and hands-on experience with Excel, SQL, and Tableau.",
-  "image": "assets/certificates/DataAnalyticsEssentialsUpdate20261123-20-29tj02_page-0001.jpg",
-    "badge": "assets/certificates/data-analytics-essentials.png"
-}
-,
-    {"title":"IBM SkillsBuild Data Analytics","issuer":"IBM SkillsBuild and SkillUp Online","date":"Dec 2023","description":"Data Analytics and Python program.","image":"assets/certificates/IBM.jpg"},
-    {"title":"Dean's List — Academic Excellence Award","issuer":"Egypt University of Informatics","date":"Fall 2025","description":"Awarded for outstanding academic achievement as a Senior Business Analytics student.","image":"assets/certificates/award.jpeg"},
-    {"title":"Data Literacy Essentials Badge","issuer":"SAS","date":"Sep 2024","description":"Fundamentals of data literacy and the role of data in decision-making.","image":"assets/certificates/DataBadge.jpeg"},
-    {"title":"Data Literacy in Practice Badge","issuer":"SAS","date":"Sep 2024","description":"Preparing, analyzing and communicating data through visualization.","image":"assets/certificates/DataBadge.jpeg"},
-    {"title":"Human Resource Life Cycle Workshop","issuer":"Orgarise Company","date":"Aug 2025","description":"HR systems, automation, compliance, policies and data-driven HR operations.","image":"assets/certificates/orgarise.png"}
+    {
+      "degree": "BSc in Business Informatics",
+      "school": "Egypt University of Informatics, Cairo, Egypt",
+      "period": "2022 — 2026",
+      "description": "Major: Business Analytics | GPA: 3.7/4.0 | Dean's List — Fall 2025"
+    }
   ],
   
-  "languages": ["Arabic — Native", "English — Professional working proficiency"]
+  "skills": [
+  {"label": "SQL — SQL Server, Joins & Subqueries", "level": 90},
+  {"label": "Power BI — Power Query, DAX & Data Modeling", "level": 95},
+  {"label": "Python — Pandas, NumPy, Matplotlib & Scikit-learn", "level": 98},
+  {"label": "Excel — Data Cleaning, PivotTables & Reporting", "level": 98},
+  {"label": "Tableau — Data Visualization & Interactive Dashboards", "level": 90},
+  {"label": "Data Analytics — EDA, Data Validation & KPI Analysis", "level": 95},
+  {"label": "Machine Learning — Predictive Modeling & Recommendations", "level": 95},
+  {"label": "Business Analysis — Requirements, BRDs & User Stories", "level": 90}
+],
+
+  "certificates": [
+    {
+      "title": "Data Analytics Essentials",
+      "issuer": "Cisco Networking Academy",
+      "date": "Nov 2026",
+      "description": "Data analytics processes, data cleaning, statistical analysis, and data visualization using Excel, SQL, and Tableau.",
+      "image": "assets/certificates/DataAnalyticsEssentialsUpdate20261123-20-29tj02_page-0001.jpg",
+      "badge": "assets/certificates/data-analytics-essentials.png"
+    },
+    {
+      "title": "IBM SkillsBuild Data Analytics",
+      "issuer": "IBM SkillsBuild and SkillUp Online",
+      "date": "Dec 2023",
+      "description": "Data analytics and Python programming fundamentals.",
+      "image": "assets/certificates/IBM.jpg"
+    },
+    {
+      "title": "Dean's List — Academic Excellence Award",
+      "issuer": "Egypt University of Informatics",
+      "date": "Fall 2025",
+      "description": "Recognized for outstanding academic achievement as a Business Analytics student.",
+      "image": "assets/certificates/award.jpeg"
+    },
+    {
+      "title": "Data Literacy Essentials Badge",
+      "issuer": "SAS",
+      "date": "Sep 2024",
+      "description": "Fundamentals of data literacy and data-driven decision-making.",
+      "image": "assets/certificates/DataBadge.jpeg"
+    },
+    {
+      "title": "Data Literacy in Practice Badge",
+      "issuer": "SAS",
+      "date": "Sep 2024",
+      "description": "Preparing, analyzing, visualizing, and communicating data effectively.",
+      "image": "assets/certificates/DataBadge.jpeg"
+    },
+    {
+      "title": "Human Resource Life Cycle Workshop",
+      "issuer": "Orgarise Company",
+      "date": "Aug 2025",
+      "description": "HR systems, automation, compliance, policies, and data-driven HR operations.",
+      "image": "assets/certificates/orgarise.png"
+    }
+  ],
+  "languages": [
+    "Arabic — Native",
+    "English — Professional working proficiency"
+  ]
 }
