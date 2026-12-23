@@ -2,8 +2,8 @@
   "name": "Malak Zenbaa",
   "title": "Data Analyst | SQL | Power BI | Python | Excel | Tableau",
   "cvUrl": "https://drive.google.com/file/d/1awghWa7CcSq7mflkqVn0CsgouvBTS0hr/view?usp=sharing",
-  "roles": ["Data Analyst", "Business Intelligence", "Data Analytics"],
-  "summary": "Business Informatics graduate specializing in Business Analytics, with professional experience as a Business Analyst and hands-on data analytics projects using SQL, Power BI, Python, Excel, and Tableau. Skilled in data cleaning, exploratory data analysis, KPI reporting, data modeling, and interactive dashboard development. Passionate about transforming complex datasets into actionable business insights and supporting data-driven decision-making.",
+  "roles": ["Data Analyst", "Business Intelligence Analyst"],
+  "summary": "I'm Malak, a Business Informatics graduate specializing in Business Analytics. I currently work as a Business Analyst at SelectEG.\n\nI enjoy exploring how customers shop, how businesses perform and where there’s room for improvement. I use SQL, Python, Power BI, Tableau and Excel to investigate those questions.\n\nMy work at SelectEG has shaped how I approach data projects. I start by asking what decision someone needs to make. Then I explore the data and explain what the findings mean for that decision.",
   "contact": {
     "email": "malaksamanoudie@gmail.com",
     "phone": "+20 1122269928",
@@ -17,34 +17,35 @@
     {"value": "2026", "label": "Graduation Year"}
   ],
   "services": [
-    {
-      "icon": "chart",
-      "title": "Data Analytics",
-      "description": "Cleaning, transforming, validating, and analyzing data using SQL, Python, and Excel to identify trends, answer business questions, and generate actionable insights."
-    },
-    {
-      "icon": "dashboard",
-      "title": "Business Intelligence",
-      "description": "Developing interactive Power BI and Tableau dashboards using Power Query, DAX, data modeling, KPI reporting, and data storytelling."
-    },
-    {
-      "icon": "briefcase",
-      "title": "Business Analysis",
-      "description": "Analyzing business requirements, preparing BRDs and user stories, and collaborating with stakeholders and technical teams to support effective business solutions."
-    },
-    {
-      "icon": "code",
-      "title": "Predictive Analytics",
-      "description": "Applying Python and machine learning techniques, including regression and recommendation systems, to identify patterns and support data-driven decisions."
-    }
-  ],
+  {
+    "icon": "chart",
+    "title": "Data Analysis",
+    "description": "Cleaning, transforming and analyzing data using SQL, Python and Excel to identify trends, uncover patterns and answer business questions."
+  },
+  {
+    "icon": "dashboard",
+    "title": "Business Intelligence",
+    "description": "Developing interactive dashboards and reports using Power BI and Tableau to monitor KPIs, track performance and communicate business insights."
+  },
+  {
+    "icon": "briefcase",
+    "title": "Business Analysis",
+    "description": "Gathering and analyzing business requirements, preparing BRDs and user stories, and collaborating with stakeholders and technical teams to define business solutions."
+  },
+  {
+    "icon": "code",
+    "title": "Predictive Analytics",
+    "description": "Applying statistical and machine learning techniques, including regression and recommendation systems, to explore relationships, predict outcomes and support decision-making."
+  }
+],
+  
   "experience": [
-    {
-      "role": "Business Analyst",
-      "company": "SelectEG",
-      "period": "Aug 2026 — Present",
-      "description": "Gather, analyze, and document business requirements in collaboration with stakeholders and technical teams. Track project deliverables, work items, and operational statuses within the Delivery Hub. Coordinate BRD reviews and cross-functional follow-ups to clarify requirements and support project delivery."
-    },
+   {
+  "role": "Business Analyst",
+  "company": "SelectEG",
+  "period": "Aug 2026 — Present",
+  "description": "Gather and analyze business requirements, translating them into functional specifications and user stories. Prepare Business Requirements Documents (BRDs) and review them with stakeholders and technical teams to resolve discrepancies before implementation. Track project deliverables, work items and progress through Delivery Hub."
+},
     {
       "role": "Sales Representative",
       "company": "Red Bull",
@@ -73,15 +74,31 @@
     }
   ],
   
-  "skills": [
-  {"label": "SQL — SQL Server, Joins & Subqueries", "level": 90},
-  {"label": "Power BI — Power Query, DAX & Data Modeling", "level": 95},
-  {"label": "Python — Pandas, NumPy, Matplotlib & Scikit-learn", "level": 98},
-  {"label": "Excel — Data Cleaning, PivotTables & Reporting", "level": 98},
-  {"label": "Tableau — Data Visualization & Interactive Dashboards", "level": 90},
-  {"label": "Data Analytics — EDA, Data Validation & KPI Analysis", "level": 95},
-  {"label": "Machine Learning — Predictive Modeling & Recommendations", "level": 95},
-  {"label": "Business Analysis — Requirements, BRDs & User Stories", "level": 90}
+"skills": [
+  {
+    "label": "SQL — SQL Server, Joins, Subqueries, Aggregate Functions, GROUP BY & CASE WHEN"
+  },
+  {
+    "label": "Power BI — Power Query, DAX, Data Modeling & KPI Dashboards"
+  },
+  {
+    "label": "Python — pandas, NumPy, Matplotlib & scikit-learn"
+  },
+  {
+    "label": "Excel — PivotTables, XLOOKUP, VLOOKUP, SUMIFS, COUNTIFS & Conditional Formatting"
+  },
+  {
+    "label": "Tableau — Data Visualization & Interactive Dashboards"
+  },
+  {
+    "label": "Data Analytics — Data Cleaning, Data Validation, EDA, RFM Segmentation & Trend Analysis"
+  },
+  {
+    "label": "Machine Learning — Regression & Recommendation Systems"
+  },
+  {
+    "label": "Business Analysis — Requirements Gathering, BRDs, User Stories & Stakeholder Communication"
+  }
 ],
 
   "certificates": [
@@ -93,19 +110,19 @@
       "image": "assets/certificates/DataAnalyticsEssentialsUpdate20261123-20-29tj02_page-0001.jpg",
       "badge": "assets/certificates/data-analytics-essentials.png"
     },
-    {
-      "title": "IBM SkillsBuild Data Analytics",
-      "issuer": "IBM SkillsBuild and SkillUp Online",
-      "date": "Dec 2023",
-      "description": "Data analytics and Python programming fundamentals.",
-      "image": "assets/certificates/IBM.jpg"
-    },
-    {
+        {
       "title": "Dean's List — Academic Excellence Award",
       "issuer": "Egypt University of Informatics",
       "date": "Fall 2025",
       "description": "Recognized for outstanding academic achievement as a Business Analytics student.",
       "image": "assets/certificates/award.jpeg"
+    },
+       {
+      "title": "Data Literacy in Practice Badge",
+      "issuer": "SAS",
+      "date": "Sep 2024",
+      "description": "Preparing, analyzing, visualizing, and communicating data effectively.",
+      "image": "assets/certificates/DataBadge.jpeg"
     },
     {
       "title": "Data Literacy Essentials Badge",
@@ -115,12 +132,13 @@
       "image": "assets/certificates/DataBadge.jpeg"
     },
     {
-      "title": "Data Literacy in Practice Badge",
-      "issuer": "SAS",
-      "date": "Sep 2024",
-      "description": "Preparing, analyzing, visualizing, and communicating data effectively.",
-      "image": "assets/certificates/DataBadge.jpeg"
+      "title": "IBM SkillsBuild Data Analytics",
+      "issuer": "IBM SkillsBuild and SkillUp Online",
+      "date": "Dec 2023",
+      "description": "Data analytics and Python programming fundamentals.",
+      "image": "assets/certificates/IBM.jpg"
     },
+ 
     {
       "title": "Human Resource Life Cycle Workshop",
       "issuer": "Orgarise Company",

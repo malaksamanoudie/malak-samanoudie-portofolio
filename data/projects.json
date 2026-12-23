@@ -4,7 +4,7 @@
     "title": "Bank Marketing Campaign Analysis",
     "year": "2026",
     "category": "Data Analytics · Marketing Analytics",
-    "description": "Conducted an end-to-end marketing analytics project to evaluate bank campaign performance, identify high-converting customer segments, and uncover opportunities to improve term deposit subscriptions. Used Excel for data preparation, SQL for exploratory analysis, and Tableau for interactive KPI reporting and business recommendations.",
+    "description": "Analyzed 4,521 bank campaign records using Excel, SQL and Tableau. Customers with a successful previous campaign outcome subscribed at a rate of 64.34%, compared with 11.52% overall.",
     "tools": [
       "Excel",
       "SQL",
@@ -15,10 +15,9 @@
     "cover": "assets/projects/Bankmarketing/BankMarketingDashboard.png",
     "gallery": [],
     "highlights": [
-      "Analyzed 4,521 customer records, identifying 521 successful term deposit subscriptions and an overall conversion rate of 11.52%.",
+      "Recorded 521 term deposit subscriptions across 4,521 campaign records.",
       "Performed data cleaning, missing-value assessment, outlier detection, and data validation in Excel.",
       "Used SQL to evaluate conversion patterns across customer demographics, contact channels, and campaign characteristics.",
-      "Identified a 64.34% conversion rate among customers whose previous campaign outcome was successful.",
       "Identified retirees and customers aged 70+ as high-converting segments, with conversion rates of 23.48% and 39.34%, respectively.",
       "Observed a conversion rate of 46.25% in October compared with 6.65% in May, highlighting differences in historical campaign performance.",
       "Built an interactive Tableau dashboard featuring four KPIs, six charts, dynamic filters, and conversion lift analysis.",
@@ -26,125 +25,12 @@
     ],
     "link": "https://public.tableau.com/views/TableauPackagedWorkbook_17972492653320/BankMarketingDashboard"
   },
-
- {
-    "id": "personalized-product-recommendation",
-    "title": "Personalized Product Recommendation System",
-    "year": "2026",
-    "category": "Machine Learning · Recommender Systems",
-    "description": "Developed a personalized product recommendation system using CatBoost and XGBoost to estimate customer-product interaction probabilities and rank products based on purchasing history, category preferences, and behavioral features. Evaluated both classification performance and top-10 ranking quality using ROC-AUC, Log Loss, and NDCG@10.",
-    "tools": [
-      "Python",
-      "Pandas",
-      "Scikit-learn",
-      "CatBoost",
-      "XGBoost",
-      "Joblib"
-    ],
-    "cover": "assets/projects/Recommendation/Figure_1.png",
-    "gallery": [],
-    "highlights": [
-      "Engineered customer behavior features, including purchase frequency, recency, and category preferences.",
-      "Used GroupShuffleSplit to keep training and test users separate, reducing the risk of user overlap during evaluation.",
-      "Trained and compared CatBoost and XGBoost classifiers to estimate customer-product interaction probabilities.",
-      "Achieved a ROC-AUC of 0.82 and Log Loss of 0.52 using CatBoost.",
-      "Achieved an NDCG@10 of 0.9262 for top-10 recommendation ranking quality.",
-      "Ranked products by predicted interaction probabilities and serialized the trained model using Joblib."
-    ]
-  },
-
   {
-    "id": "vehicle-routing-optimization",
-    "title": "Vehicle Routing Optimization Using Metaheuristic Algorithms",
-    "year": "2026",
-    "category": "Machine learning . Operations Research · Route Optimization",
-    "description": "Developed a Python-based optimization solution for the Vehicle Routing Problem with Time Windows (VRPTW). Implemented metaheuristic and local search methods to explore feasible delivery routes while accounting for vehicle capacity, customer time windows, and total travel distance.",
-    "tools": [
-      "Python",
-      "NumPy",
-      "SciPy",
-      "PySwarms",
-      "Matplotlib",
-      "Genetic Algorithm",
-      "Particle Swarm Optimization",
-      "2-Opt"
-    ],
-    "cover": "assets/projects/VRPTW/Figure_1.png",
-    "gallery": [
-      "assets/projects/VRPTW/Figure_2.png"
-    ],
-    "highlights": [
-      "Implemented Genetic Algorithm (GA) and Particle Swarm Optimization (PSO) to explore alternative routing solutions.",
-      "Applied 2-Opt local search and route relocation techniques to refine candidate routes.",
-      "Developed a hybrid GA + 2-Opt approach combining global and local search.",
-      "Implemented feasibility checks for vehicle capacity, customer time windows, and customer coverage.",
-      "Considered total travel distance and vehicle utilization in the optimization process.",
-      "Visualized delivery routes using Matplotlib to support solution interpretation."
-    ]
-  },
-
-{
-    "id": "dynamic-pricing-prediction",
-    "title": "Dynamic Pricing Prediction",
-    "year": "2026",
-    "category": "Machine Learning · Regression",
-    "description": "Developed a retail price prediction system to estimate product prices from competitor pricing, inventory levels, and historical sales data. Compared Linear Regression, Random Forest, and XGBoost using a machine learning workflow incorporating preprocessing, feature engineering, and regression evaluation.",
-    "tools": [
-      "Python",
-      "Pandas",
-      "Scikit-learn",
-      "XGBoost",
-      "Random Forest",
-      "Linear Regression",
-      "Joblib"
-    ],
-    "cover": "assets/projects/dynamicpriceprediction/f1.png",
-    "gallery": [],
-    "highlights": [
-      "Trained and compared Linear Regression, Random Forest, and XGBoost models for product price prediction.",
-      "Implemented preprocessing pipelines and feature engineering for model development.",
-      "Evaluated predictive performance using MAE, RMSE, and R².",
-      "Analyzed feature importance to understand model-based pricing predictors.",
-      "Selected XGBoost based on its ability to capture nonlinear relationships and its comparable predictive performance.",
-      "Serialized the trained prediction pipeline using Joblib."
-    ]
-  },
-
-  
- {
-    "id": "recruitment-analytics",
-    "title": "Recruitment Analytics — Hiring Performance & Source Intelligence",
-    "year": "2026",
-    "category": "Data Analytics · HR Analytics",
-    "description": "Developed a two-page Power BI dashboard to evaluate recruitment efficiency, hiring outcomes, and recruitment source performance across departments and channels. Transformed 5,200 application records and developed DAX measures to identify hiring bottlenecks and compare recruitment effectiveness.",
-    "tools": [
-      "Power BI",
-      "Power Query",
-      "DAX"
-    ],
-    "cover": "assets/projects/recruitment/1.png",
-    "gallery": [
-      "assets/projects/recruitment/2.png",
-      "assets/projects/recruitment/3.png",
-      "assets/projects/recruitment/4.png"
-    ],
-    "highlights": [
-      "Cleaned and transformed recruitment data in Power Query, addressing duplicate records and missing values.",
-      "Developed reusable DAX measures for application volume, hires, hiring rate, offer acceptance, and average time to hire.",
-      "Analyzed 5,200 applications and 576 successful hires, identifying an overall hiring rate of 11.08%.",
-      "Identified referrals as the recruitment source with the highest hiring rate (13.52%).",
-      "Identified Engineering as the department with the longest average time to hire (47.44 days).",
-      "Built two interactive dashboard pages with synchronized slicers, expandable filters, and bookmark-based navigation."
-    ]
-  },
-
-{
-  
     "id": "global-electronics-analytics",
     "title": "Global Electronics — Retail & Customer Analytics",
     "year": "2026",
     "category": "Data Analytics · Retail & Customer Analytics",
-    "description": "Developed an end-to-end retail analytics project combining Python-based data preparation and RFM customer segmentation with Power BI reporting. Built a three-page report to evaluate customer purchasing behavior, revenue growth, profitability, and product and store performance.",
+    "description": "Analyzed purchasing patterns across 11,820 retail customers and used Python for RFM segmentation. Built a three-page Power BI report on customer value, sales and store performance.",
     "tools": [
       "Python",
       "Pandas",
@@ -170,37 +56,38 @@
       "Implemented contextual tooltips, expandable filters, page navigation, and a revenue decomposition tree."
     ]
   },
-
-
   {
-    "id": "ecommerce-delivery-analysis",
-    "title": "E-Commerce Delivery & Customer Experience",
+    "id": "recruitment-analytics",
+    "title": "Recruitment Analytics — Hiring Performance & Source Intelligence",
     "year": "2026",
-    "category": "Data Analytics · E-Commerce & Logistics",
-    "description": "Developed an interactive Power BI dashboard to evaluate e-commerce sales, delivery reliability, and customer experience. Analyzed order and revenue trends alongside delivery performance, customer reviews, product categories, and geographic patterns to support operational and commercial insights.",
+    "category": "Data Analytics · HR Analytics",
+    "description": "Built a two-page Power BI dashboard to track 5,200 applications and 576 hires. Referrals had the highest hiring rate at 13.52%, compared with 11.08% overall.",
     "tools": [
       "Power BI",
       "Power Query",
-      "DAX",
-      "Data Modeling"
+      "DAX"
     ],
-    "cover": "assets/projects/ecommercepbi/ecommercepbi.png",
-    "gallery": [],
+    "cover": "assets/projects/recruitment/1.png",
+    "gallery": [
+      "assets/projects/recruitment/2.png",
+      "assets/projects/recruitment/3.png",
+      "assets/projects/recruitment/4.png"
+    ],
     "highlights": [
-      "Analyzed approximately $14M in revenue across 99K orders.",
-      "Measured delivery duration, late-delivery rate, and customer review scores.",
-      "Identified leading product categories and states through performance analysis.",
-      "Built interactive KPI reporting, slicers, and visualizations for sales, logistics, and customer experience."
+      "Cleaned and transformed recruitment data in Power Query, addressing duplicate records and missing values.",
+      "Developed reusable DAX measures for application volume, hires, hiring rate, offer acceptance, and average time to hire.",
+      "Analyzed 5,200 applications and 576 successful hires, identifying an overall hiring rate of 11.08%.",
+      "Identified referrals as the recruitment source with the highest hiring rate (13.52%).",
+      "Identified Engineering as the department with the longest average time to hire (47.44 days).",
+      "Built two interactive dashboard pages with synchronized slicers, expandable filters, and bookmark-based navigation."
     ]
   },
-
-
-   {
+  {
     "id": "manufacturing-downtime-analysis",
     "title": "Manufacturing Downtime Analysis",
     "year": "2026",
     "category": "Data Analytics · Manufacturing & Operations",
-    "description": "Developed an interactive Power BI dashboard to evaluate manufacturing downtime, production efficiency, and batch-level performance. Prepared production data, built a relational data model, and developed DAX measures to identify major downtime drivers and operational improvement opportunities.",
+    "description": "Analyzed 1,388 minutes of manufacturing downtime in Power BI. Machine issues accounted for 42.2% of downtime, making them the largest contributor.",
     "tools": [
       "Power BI",
       "Power Query",
@@ -213,17 +100,37 @@
       "Cleaned and transformed production and downtime records using Power Query.",
       "Built a relational data model connecting productivity, downtime, product, and factor tables.",
       "Developed DAX measures to track downtime, production time, and batch performance.",
-      "Identified machine issues as accounting for 42.2% of total downtime, highlighting a potential priority for operational improvement.",
+      "Identified machine issues as a priority for further maintenance investigation.",
       "Built interactive KPIs, slicers, and performance visualizations to support downtime analysis."
     ]
   },
-
- {
+  {
+    "id": "ecommerce-delivery-analysis",
+    "title": "E-Commerce Delivery & Customer Experience",
+    "year": "2026",
+    "category": "Data Analytics · E-Commerce & Logistics",
+    "description": "Analyzed 99,000 orders in Power BI to explore how delivery delays related to customer reviews. Late orders received lower review scores than on-time orders.",
+    "tools": [
+      "Power BI",
+      "Power Query",
+      "DAX",
+      "Data Modeling"
+    ],
+    "cover": "assets/projects/ecommercepbi/ecommercepbi.png",
+    "gallery": [],
+    "highlights": [
+      "Delivery took 12.5 days on average, and 6.8% of orders arrived late.",
+      "Compared customer review scores for late and on-time deliveries.",
+      "Identified leading product categories and states through performance analysis.",
+      "Built interactive KPI reporting, slicers, and visualizations for sales, logistics, and customer experience."
+    ]
+  },
+  {
     "id": "ai-ecommerce-analytics",
     "title": "AI-Powered E-Commerce Analytics System",
     "year": "Graduation Project",
     "category": "Machine Learning · E-Commerce Analytics",
-    "description": "Developed an integrated AI-powered e-commerce analytics system as a graduation project, combining product price prediction, personalized recommendations, and business intelligence dashboards. The system brings together product, order, subscription, and customer data to support pricing, personalization, and performance analysis.",
+    "description": "Combined price prediction, personalized product recommendations and performance dashboards in an e-commerce graduation project. Used product, order, subscription and customer data to support pricing and reporting.",
     "tools": [
       "Python",
       "Machine Learning",
@@ -242,6 +149,84 @@
       "Built personalized product recommendation models to support customer-level personalization.",
       "Designed KPI dashboards for product, order, subscription, and customer performance."
     ]
+  },
+  {
+    "id": "personalized-product-recommendation",
+    "title": "Personalized Product Recommendation System",
+    "year": "2026",
+    "category": "Machine Learning · Recommender Systems",
+    "description": "Compared CatBoost and XGBoost to rank products using customer purchase history and preferences. CatBoost achieved a ROC-AUC of 0.82 on the interaction prediction task.",
+    "tools": [
+      "Python",
+      "Pandas",
+      "Scikit-learn",
+      "CatBoost",
+      "XGBoost",
+      "Joblib"
+    ],
+    "cover": "assets/projects/Recommendation/Figure_1.png",
+    "gallery": [],
+    "highlights": [
+      "Engineered customer behavior features, including purchase frequency, recency, and category preferences.",
+      "Used GroupShuffleSplit to keep training and test users separate, reducing the risk of user overlap during evaluation.",
+      "Trained and compared CatBoost and XGBoost classifiers to estimate customer-product interaction probabilities.",
+      "Achieved a ROC-AUC of 0.82 and Log Loss of 0.52 using CatBoost.",
+      "Achieved an NDCG@10 of 0.9262 for top-10 recommendation ranking quality.",
+      "Ranked products by predicted interaction probabilities and serialized the trained model using Joblib."
+    ]
+  },
+  {
+    "id": "dynamic-pricing-prediction",
+    "title": "Dynamic Pricing Prediction",
+    "year": "2026",
+    "category": "Machine Learning · Regression",
+    "description": "Used 6,000 retail records to compare Linear Regression, Random Forest and XGBoost for price prediction. The models used competitor prices, inventory levels and past sales to estimate product prices in Egyptian pounds.",
+    "tools": [
+      "Python",
+      "Pandas",
+      "Scikit-learn",
+      "XGBoost",
+      "Random Forest",
+      "Linear Regression",
+      "Joblib"
+    ],
+    "cover": "assets/projects/dynamicpriceprediction/f1.png",
+    "gallery": [],
+    "highlights": [
+      "Sorted records by date, trained on the earliest 70% and tested on the most recent 30%.",
+      "Implemented preprocessing pipelines and feature engineering for model development.",
+      "Evaluated predictive performance using MAE, RMSE, and R².",
+      "Analyzed feature importance to understand model-based pricing predictors.",
+      "Saved the selected XGBoost pipeline with Joblib for reuse."
+    ]
+  },
+  {
+    "id": "vehicle-routing-optimization",
+    "title": "Vehicle Routing Optimization Using Metaheuristic Algorithms",
+    "year": "2026",
+    "category": "Machine learning . Operations Research · Route Optimization",
+    "description": "Compared genetic algorithms and particle swarm optimization for delivery routes with capacity limits and customer time windows. Used local search to refine routes and checked that every customer was covered.",
+    "tools": [
+      "Python",
+      "NumPy",
+      "SciPy",
+      "PySwarms",
+      "Matplotlib",
+      "Genetic Algorithm",
+      "Particle Swarm Optimization",
+      "2-Opt"
+    ],
+    "cover": "assets/projects/VRPTW/Figure_1.png",
+    "gallery": [
+      "assets/projects/VRPTW/Figure_2.png"
+    ],
+    "highlights": [
+      "Implemented Genetic Algorithm (GA) and Particle Swarm Optimization (PSO) to explore alternative routing solutions.",
+      "Applied 2-Opt local search and route relocation techniques to refine candidate routes.",
+      "Developed a hybrid GA + 2-Opt approach combining global and local search.",
+      "Implemented feasibility checks for vehicle capacity, customer time windows, and customer coverage.",
+      "Considered total travel distance and vehicle utilization in the optimization process.",
+      "Visualized delivery routes using Matplotlib to support solution interpretation."
+    ]
   }
 ]
-
