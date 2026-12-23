@@ -96,7 +96,9 @@ function counterMarkup(value) {
 function aboutPage() {
   return `
     ${heading("About Me")}
-    <div class="copy"><p>${esc(site.summary)}</p><p>I combine business analysis with hands-on data analytics, helping translate requirements and raw information into structured reporting, useful dashboards and clearer business decisions.</p></div>
+<div class="copy">
+  ${site.summary.split("\n\n").map(p => `<p>${esc(p)}</p>`).join("")}
+</div>
 
     <section class="content-block">
       <h3 class="content-heading">Analytics Snapshot</h3>
